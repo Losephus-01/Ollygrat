@@ -1,5 +1,5 @@
 /**
- * Ollygrat Technologies - Main JavaScript
+ * Olygrat Technologies - Main JavaScript
  * Handles navigation, smooth scrolling, mobile menu, and form interactions
  */
 
@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const preferredTime = document.getElementById('preferredTime').value;
             
             if (deviceType && problem && preferredTime) {
-                const message = `Hi Ollygrat, I'd like to book a repair:\n\nDevice: ${deviceType}\nProblem: ${problem}\nPreferred Time: ${preferredTime}`;
+                const message = `Hi Olygrat, I'd like to book a repair:\n\nDevice: ${deviceType}\nProblem: ${problem}\nPreferred Time: ${preferredTime}`;
                 const encodedMessage = encodeURIComponent(message);
                 const whatsappURL = `https://wa.me/2347039992436?text=${encodedMessage}`;
                 
